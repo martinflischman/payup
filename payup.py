@@ -5,7 +5,7 @@ group_size = 8
 grand_total = cost + service_charge
 total_per_person = grand_total / group_size
 
-print("Welcome to PayUp!")
+print("🤑 Welcome to PayUp!")
 print()
 print(f"Here's the breakdown for dinner at {event_name}:")
 print()
