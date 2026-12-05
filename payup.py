@@ -1,10 +1,14 @@
-event_name = "Holy Dough"
-cost = 158
-service_charge = (cost / 100) * 10
-group_size = 8
+print()
+event_name = input("What is the name of the event or occasion? ")
+cost = float(input("What is the bill amount? "))
+service_charge = float(
+    input("How much would you like to add as a tip or service charge? ")
+)
+group_size = int(input("What is your group size? "))
 grand_total = cost + service_charge
 total_per_person = grand_total / group_size
 
+print()
 print("🤑 Welcome to PayUp!")
 print()
 print(f"Here's the breakdown for dinner at {event_name}:")
