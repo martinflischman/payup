@@ -8,20 +8,20 @@ service_charge = float(
 )
 group_size = int(input("How many people were in your group? "))
 
-service_charge_total = float((service_charge / 100) * cost)
+service_charge_total = (service_charge / 100) * cost
 
-grand_total = float(cost + service_charge_total)
+grand_total = cost + service_charge_total
 
-total_per_person = float(grand_total / group_size)
+total_per_person = grand_total / group_size
 
 print()
 print("🤑 Welcome to PayUp!")
 print()
-print(f"Here's the breakdown for dinner at {event_name}:")
+print(f"Here's the breakdown for {event_name}:")
 print()
-print(f"Cost: ${cost}")
-print(f"Service charges: ${service_charge_total}")
+print(f"Cost: ${cost:.2f}")
+print(f"Service charges: ${service_charge_total:.2f}")
 print(f"Group size: {group_size}")
-print(f"Grand total: ${grand_total}")
+print(f"Grand total: ${grand_total:.2f}")
 print()
-print(f"Each person must PayUp: ${round(total_per_person)}")
+print(f"Each person must PayUp: ${total_per_person:.2f}")
